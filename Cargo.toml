@@ -94,6 +94,7 @@ members = [
     "crates/oversight-quorum",
     "rust/continuity-orchestrator",
     "rust/sovereign-continuity-ledger",
+    "ios/tools/reachability-prober",
     "rust",
     "rust-wasm"
 ]
